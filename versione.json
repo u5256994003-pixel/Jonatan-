@@ -1,9 +1,9 @@
 {
- "numero": 34,
- "nome": "4.7",
+ "numero": 35,
+ "nome": "4.8",
  "minimo": 31,
- "sha256": "e53c9f8c6b789c2dac9037d1496fbb1df3dca3d48e361435a5fa886fa989a3cd",
- "byte": 3017019,
- "novita": "• Critica: adesso il testo è davvero negativo\n• Scegli tu il cantante, con 9 nomi in più\n• Via gli oggetti strani dal video",
- "firma": "QDqmMm7JiCM38qW/9vHr7CHpBD9ZO8JEmY4Ux3u+q5tJ8WsHPxjl5i9iGXHDB0vDDq3ij/97qTxt4dCkC9+ynF5cJysMy0kbYzaml0lWSM20OOIPwAwK12RjnjhQOvi6Rb3XItlMfsZsYggQJksHcVjT/GdjeQ00XlC9Xe1WK9/pDFYQKK1xg60RrL8LvALpmI9P0cXtMOB0xN38pYojhihD6B/DV1/t+58Hm/7uckfUJE5NrI6vMyE9zkDCrukcvNeqFOt2/qa1/5Zd+o+lJQMsNuW0u0C/rcQS8Qa3BuWvTevggLnoOndTwiKONL8fVf6J9HfUbKhpZ+gYYMeb2w=="
+ "sha256": "130c070ff29ec7705f5e85de626676f8477b47dd4d499ea232c36465d66cf032",
+ "byte": 3017393,
+ "novita": "• Disegni più giusti: niente premi quando critichi, niente simboli brutti quando fai un elogio\n• I tasti Sì e No solo quando servono\n• La X non copre più il disegno",
+ "firma": "lpUeIUoKOO8cBEDmeVABG0VUnddGGA8oRU1gzQ5zdBoInGJTuz6V0gI+W3Lge/YVsnFQkdVmspUGwuaeOkTNUOIILukbNX+otifa5gG7Phm4ylZadZhUjxuv6sn+bvAzGUjQov0iVaMQB3bEto+Rg6pqBBONgkp0wQr1Vqh/ZgiL5AxaTe1P8A5jvU6M1vfPcHC1imlv+ka219lN9fDanEw9PV95Wat57Cg+nBv+ofS6hpJnzTXcZAfItmhR0ZTCNfy3nBgZIDNue7xcH7pVktrt93+OMjAE6XUzP0JEkxvOxsbpNjoOLQFchWymjMJ0cs9zSxfDeO6nlMkmagr/3g=="
 }
