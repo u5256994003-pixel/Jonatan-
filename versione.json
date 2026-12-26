@@ -1,9 +1,9 @@
 {
- "numero": 32,
- "nome": "4.5",
+ "numero": 33,
+ "nome": "4.6",
  "minimo": 31,
- "sha256": "a769981276852ed3ca129173151d875236c75c08dfac1125dd303eb1fb90a519",
- "byte": 2174572,
- "novita": "• Prova del tasto Aggiorna: se leggi questo, funziona!\n• Corretto un errore: nelle critiche a volte l'app aggiungeva da sola \"Tanta roba\" all'inizio",
- "firma": "h8Hg4+2zFZ5TkBGlmaOAr3yJ4wQ7Brx88QaIIx3GEvf6zsaLm/KS3/P3rM2QnCR+miey0P7APMHUnJF2X18s+40Mnsb/Oh+KqJQLwQNPBMFKhIcqumkzB9kLJm9DdkYpMhhYI6Djek/QYv4abABwE6624oojJ3nkMoWN75Djpsk1/bBG+Aao1Ry5ukPWAVmskXtdHbcaahCS1yFUPX1B87w2gcm+q6uXIJBuLNovKlFGRvVCAu6W1AvHCCesc4iSU/TKa7fbf/QmkzYvJFrRkriJnMCMkHKfuPz4KCWJq6vzdT0FcIQNzVISO9RZySKZXzgowOlKTKW9zVtj8+r5Lw=="
+ "sha256": "6c7df93b428a24e4ec538a59498552cb850e8a4af206f72acf7d75246a0b5537",
+ "byte": 3001591,
+ "novita": "• Oggetti in 3D vero, tutti di musica: microfoni, vinile, cuffie, casse, mixer, tastiera, chitarra, stereo, cassetta, palco, disco d'oro\n• Suoni veri: ogni oggetto ha il suo\n• Tutti gli altri disegni più morbidi e curati",
+ "firma": "hDSaC47pm/4TimouzFyrsbWTZ9zo3IZVeN/DAUcLv8EljufElW/tWYINNdlR1rC2L2Fm4qDkI56DLuE4Mg4cKL0eWzV8Yd6kO1WugkDqrYUdcZWtgpsvNztZLmnVxlmyggm5gbf6Muy7s9/Gdlyt9mGQMsjg6WZNUKg7pU4aaPgaDZ58KF7muzjeF0/8VHwjSyb7IJ1vOEUEkfQ2u6vjnI14XtdE4hc3lopvFJIWlj0ACUiHXucvtiMC5AWk9G4StSmuvNQ/9fu7iQVOZa0AblBJ4r3ium2Ija/ZLRsyR0P6m3BPpU25QCPLRT+xOeLpEnV6rUUgrk+x/jOi19+OSQ=="
 }
