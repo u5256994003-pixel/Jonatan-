@@ -1,9 +1,9 @@
 {
- "numero": 31,
- "nome": "4.4",
+ "numero": 32,
+ "nome": "4.5",
  "minimo": 31,
- "sha256": "55eb3b39bfefcd66bd61992fd5fe89f72d940c18552a718d99769abf04edb7df",
- "byte": 2174518,
- "novita": "• Tasto Aggiorna\n• Testi consigliati rifatti\n• Simboli esatti sulla parola",
- "firma": "HJpepIiQNFRsV8nXbNqaeMTG05tu7GHNrI5/0iY9IBpRJ6eywxqB56yn+LBexDxVMFb4Zyebh+o+DVM4dCE0dc0SzJz+u/ThoDGdYHtZL+sRpzQK+RD1Zx55zOS3WI7rLpsVnf4iETl+lkomHj23FdSGHsoZ89DOnpNI5+myt98xwpwrRDHXrCR3J8AEkAwUUWmuxSMqnfu2gqEpCO4x3CVXUJWv+nlomT1In4Bsr4OxHvbHMIaYLWEr6xOv6TCSniIVV5Lht02avJbiOIBSvM7ngB9kcFykfPGWS+vWvsSrpnP7VUyLe2xNeVLg5QJ3xAP4S9Ej3h9RajI5kbtqIg=="
+ "sha256": "a769981276852ed3ca129173151d875236c75c08dfac1125dd303eb1fb90a519",
+ "byte": 2174572,
+ "novita": "• Prova del tasto Aggiorna: se leggi questo, funziona!\n• Corretto un errore: nelle critiche a volte l'app aggiungeva da sola \"Tanta roba\" all'inizio",
+ "firma": "h8Hg4+2zFZ5TkBGlmaOAr3yJ4wQ7Brx88QaIIx3GEvf6zsaLm/KS3/P3rM2QnCR+miey0P7APMHUnJF2X18s+40Mnsb/Oh+KqJQLwQNPBMFKhIcqumkzB9kLJm9DdkYpMhhYI6Djek/QYv4abABwE6624oojJ3nkMoWN75Djpsk1/bBG+Aao1Ry5ukPWAVmskXtdHbcaahCS1yFUPX1B87w2gcm+q6uXIJBuLNovKlFGRvVCAu6W1AvHCCesc4iSU/TKa7fbf/QmkzYvJFrRkriJnMCMkHKfuPz4KCWJq6vzdT0FcIQNzVISO9RZySKZXzgowOlKTKW9zVtj8+r5Lw=="
 }
