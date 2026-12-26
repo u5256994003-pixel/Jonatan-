@@ -1,9 +1,9 @@
 {
- "numero": 36,
- "nome": "4.9",
+ "numero": 37,
+ "nome": "5.0",
  "minimo": 31,
- "sha256": "89259555c0756991885378a12c0661beb1b5a7a3c482e673ca62b69cf1b1b893",
- "byte": 3017742,
- "novita": "• Testi ricontrollati: tolte le frasi non vere\n• Se incolli un testo, l'app capisce meglio se è critica o elogio\n• Tolte le scritte doppie nel video",
- "firma": "CIcOLip8RCWJq7nS7BS3jxBGOz4D+LHiBY7B1IbK9shjE1C4hsjt/nVCRai3UMS3tTqoQdzMrttva4V9vgirvUoEhxTjKSQdTGaRRYGYDB6wCPbJimKTWM+fiF3htXScJ5RUfHVeI9ZkJS6GqKdxahldvX3/K80YpyU0uTKDsMbJLSSJJ2MhWpBOC+Rb5EPOTFFAUS7L/eW7D8stZ8Hq1bvjEhYr23WsYaASbw7weum0P/a7xeUvLWLOD06229R+xgV7lQV35rdPNIJy2/s9znmOi4/Qgz2o5HAqe3v5uGX/1Cycgaxl6E7Yv0Nm4BEP2NHi62txfCzpBaCsLwYFbA=="
+ "sha256": "301aa32de5db776c3ff4c182e64b8ee912601a3b8c98ed13dc106c6f823c4a9a",
+ "byte": 3033550,
+ "novita": "• Testi rifatti: 170, critica tutta critica, elogio tutto elogio\n• Se un cantante fa uscire un disco nuovo, l'app te lo dice e i testi nuovi parlano di quello",
+ "firma": "gHc+6LdS1iK8uMnT6oKtik27LRfGeiGokuikaGcEnKqk2IrMuNrjTmZJ6DfAMyid+Qw8nq/OIvkdBiFACnsC/MjUJ4VAfKCHzNuMQ2avF28UpJy+fNHuAh13RGYKefZCT1E4xKqVCi7KoKCHujNgdZ3g3nKvgxmjxQqSRTIR4jwa0H3MPGAQ6GMWWVDlSOjRwKWbF1839TiwFziZ2Uc+VntomPdB7O7yqKjKdNqDu4r7EIviGkAxIGMvvVmTw2/jTFcMgrnk/yWnCe1Wr+qmYGfhgv47Ei4cuKLYaMEOPnaiHo0+f8axnl4pckkh+1adSALIL77xwInhYXQPaB3g3w=="
 }
