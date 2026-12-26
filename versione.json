@@ -1,9 +1,9 @@
 {
- "numero": 37,
- "nome": "5.0",
+ "numero": 38,
+ "nome": "5.1",
  "minimo": 31,
- "sha256": "301aa32de5db776c3ff4c182e64b8ee912601a3b8c98ed13dc106c6f823c4a9a",
- "byte": 3033550,
- "novita": "• Testi rifatti: 170, critica tutta critica, elogio tutto elogio\n• Se un cantante fa uscire un disco nuovo, l'app te lo dice e i testi nuovi parlano di quello",
- "firma": "gHc+6LdS1iK8uMnT6oKtik27LRfGeiGokuikaGcEnKqk2IrMuNrjTmZJ6DfAMyid+Qw8nq/OIvkdBiFACnsC/MjUJ4VAfKCHzNuMQ2avF28UpJy+fNHuAh13RGYKefZCT1E4xKqVCi7KoKCHujNgdZ3g3nKvgxmjxQqSRTIR4jwa0H3MPGAQ6GMWWVDlSOjRwKWbF1839TiwFziZ2Uc+VntomPdB7O7yqKjKdNqDu4r7EIviGkAxIGMvvVmTw2/jTFcMgrnk/yWnCe1Wr+qmYGfhgv47Ei4cuKLYaMEOPnaiHo0+f8axnl4pckkh+1adSALIL77xwInhYXQPaB3g3w=="
+ "sha256": "bd7fa7bb0f00c341273526f4d62ba8325fee5c2b96932747efa027fa89dd7393",
+ "byte": 3107155,
+ "novita": "• 510 testi pronti: 15 per ogni cantante, tutti diversi\n• Prima frase più forte, 👎 solo critica, 👍 solo elogio\n• Tolte le frasi rischiose: si parla solo della musica\n• Meno oggetti e parole che non c'entrano nei video",
+ "firma": "hFGPrFKIPqL9EUgiq3h7sF2JiWVkyzkcaQuERSiKiLUAgsLyHLLM9TZURDGdd9Xk27sZJ/La7NwWOZMcmW7PrQmbIg710PDhk5OQY73zdaR8BD9I6bVuiGdngPaAlO06wSgtQbuO5VidHWMQKqI5BKu5/7NSeqZNwhkvD5vl3QPzDkRATb4toN+neCmkReBHR+Z9TASnLAipF5Z2WZeD6XLGb1qv0EC8ZNY1ENPYYNFgH3jmiQGEDZUeSe0ED45Sf0vrZHKTCbvikQAoK40y1+sfCB4n8HuEOQcG582CKB6dB+1AMWjTHoaGHMLcEy1zifOya8oht1bjMhltXl9OCw=="
 }
