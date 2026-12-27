@@ -1,9 +1,9 @@
 {
- "numero": 39,
- "nome": "5.2",
+ "numero": 40,
+ "nome": "5.3",
  "minimo": 31,
- "sha256": "0750fa4d81e5b8ecc5a355374ded095d8e0780ff0f74d9b6cf5331126c0fc9a8",
- "byte": 3108008,
- "novita": "• L'inizio del video non resta più fermo\n• Tolta l'ombra sotto al nome\n• Tolta la parola SEGNO scritta in grande",
- "firma": "XsqnT++i4/2rnSTPpw5NWKS6yVkcZpe6VR74YIDQTwez71hGr+NPC3SC1TTP708JHo7P89aszXacj7fOTsmdZZD7q1GSX+q7GVRGj533r9xRHlyoZYBwCxlfF6hs9X/ZC9MpfEMSLWS1evTvae1ZJQiYCyBTuqz9SJNmpRRmsWRyBXyBtUnssP6y85iDuqBU081IGyb+lUrrTMh1U81nqbB0d0IyH08JrIkHYqkI1WwTNFY7llvJZXyYUhvIh/YSYqT21CS2NLHGHiqpKejrO50QDUZskAdbOBpcSGjSZPmr2nwoYCNMSOpIjrJ8sZiScmCQDgt7vtEg1FurU7dfBQ=="
+ "sha256": "ab4d1939b9a8de0cfd42d35add839cf301b36e98ee07b87ebb18ccf2c3f50d6b",
+ "byte": 3111330,
+ "novita": "• Le scritte in grande hanno senso: titoli, nomi interi, frasi\n• Niente più voti messi per sbaglio\n• Niente più momenti vuoti\n• Testi corretti con i dati di oggi",
+ "firma": "ZBw0GIrRlAkoUClQReDfLLmBzrMetH3XX4y2WNDDE5HQpkrSJ4jycJJ+HQha+qNkPc9LGkM+CnR3X8fyOdJcGwz89ifqjrBE5FuD/CC702DjYroC5PqZ1mazhNoud3Lqe775O2/xPFnE5eKCNUyVnDdO5OBVplXlnGYwdC2iAs3kmvWfUSYzC7CbhnHXrjGycnzETTDXYIoqmBwMZQ+15sGoPn/8G4BNH2tdOcBkq1NPxEywejmDZFV3OYelKlWqcj31Zsnhp7pamDay3CAQpFFAw/PH8Sb03cYm4Wr+jtDhacvUdvbPOmkZQyyzOMNuij/yZBAXY2g+OBVWGtwACg=="
 }
