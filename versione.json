@@ -1,9 +1,9 @@
 {
- "numero": 38,
- "nome": "5.1",
+ "numero": 39,
+ "nome": "5.2",
  "minimo": 31,
- "sha256": "bd7fa7bb0f00c341273526f4d62ba8325fee5c2b96932747efa027fa89dd7393",
- "byte": 3107155,
- "novita": "• 510 testi pronti: 15 per ogni cantante, tutti diversi\n• Prima frase più forte, 👎 solo critica, 👍 solo elogio\n• Tolte le frasi rischiose: si parla solo della musica\n• Meno oggetti e parole che non c'entrano nei video",
- "firma": "hFGPrFKIPqL9EUgiq3h7sF2JiWVkyzkcaQuERSiKiLUAgsLyHLLM9TZURDGdd9Xk27sZJ/La7NwWOZMcmW7PrQmbIg710PDhk5OQY73zdaR8BD9I6bVuiGdngPaAlO06wSgtQbuO5VidHWMQKqI5BKu5/7NSeqZNwhkvD5vl3QPzDkRATb4toN+neCmkReBHR+Z9TASnLAipF5Z2WZeD6XLGb1qv0EC8ZNY1ENPYYNFgH3jmiQGEDZUeSe0ED45Sf0vrZHKTCbvikQAoK40y1+sfCB4n8HuEOQcG582CKB6dB+1AMWjTHoaGHMLcEy1zifOya8oht1bjMhltXl9OCw=="
+ "sha256": "0750fa4d81e5b8ecc5a355374ded095d8e0780ff0f74d9b6cf5331126c0fc9a8",
+ "byte": 3108008,
+ "novita": "• L'inizio del video non resta più fermo\n• Tolta l'ombra sotto al nome\n• Tolta la parola SEGNO scritta in grande",
+ "firma": "XsqnT++i4/2rnSTPpw5NWKS6yVkcZpe6VR74YIDQTwez71hGr+NPC3SC1TTP708JHo7P89aszXacj7fOTsmdZZD7q1GSX+q7GVRGj533r9xRHlyoZYBwCxlfF6hs9X/ZC9MpfEMSLWS1evTvae1ZJQiYCyBTuqz9SJNmpRRmsWRyBXyBtUnssP6y85iDuqBU081IGyb+lUrrTMh1U81nqbB0d0IyH08JrIkHYqkI1WwTNFY7llvJZXyYUhvIh/YSYqT21CS2NLHGHiqpKejrO50QDUZskAdbOBpcSGjSZPmr2nwoYCNMSOpIjrJ8sZiScmCQDgt7vtEg1FurU7dfBQ=="
 }
