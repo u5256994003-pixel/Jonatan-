@@ -1,9 +1,9 @@
 {
- "numero": 41,
- "nome": "5.4",
+ "numero": 42,
+ "nome": "5.5",
  "minimo": 31,
- "sha256": "313839dd007a0ab7280bc3314a425ba57e876012d217e03334d8c3fa08d9cdf0",
- "byte": 3135487,
- "novita": "• 16 cantanti nuovi: adesso sono 50\n• Rondo e altri testi corretti\n• 💬 Sottotitoli, descrizione e hashtag da copiare\n• Sistemata la lista dei testi che a volte era vuota",
- "firma": "e2XJVqIqsStBBP1q1rNsGlkB+wnMYS8MGTIvhEZABilTG76qauJ4rW2rlHSoq/H4myHgciu37PGsdN1IC+eL5ZAYGquDN8Kq0GYi2uwPL+v0YSbmbJnJ9gYqpwvKMUlCAlJpBiGDnvf1Rll94LB9Plazi6+shvqnmb3aE0C6buw8MVpnm54w/DazQSWoVdwQnrNCBFZt4C7Z/g50CGd+rePcR8NKB5Hn8wsvAN7JLFcHUeKgCr4Dv0I/U6M1Zw/rZe771opRJ1Dn5JqGpt1TuliLKHQ06E0fzmcaV8HttHToIbyWUvPp/P6YzMpEmMugZs784Fdo3ixQNVtAurzqKw=="
+ "sha256": "3d5c2a9b76ac38d6dfcdc2c23462142e4fcd49c37f79a216680096b2e654c4b1",
+ "byte": 3149934,
+ "novita": "• Altri 10 cantanti: adesso sono 60\n• L'anteprima mostra subito la grafica vera\n• Tolti oggetti e parole che non c'entravano\n• Piccoli errori sistemati",
+ "firma": "C0SLXqf7GTIg711nFFZqiNsKKRPFhjnJype12O4HvBIOeGGuy2Hxr/ICdwKy13Lvjp3OkwlB00Pqt8lZHQR9Wer6scnhIgB/+/3aC1nkcBHqgV1AEfaGGq/6qLdOdwquFBT0anDigO+F+8g4U9E1i0Q4xat5wFUzwO2DSDhWk3FH0mn3IueMIHOypE4GZ5TenBkWopl1NvQGSuCpwFw6kWrC3pq3VP5iwPmvMmuvlMG6yXSPdxIz7B2VAcewPr+wjnk1zzivFJyvy3omIegK2b3L/6e8P1/TnSr9SKojwr1yVYUpbSkTOum6BT7uBBWmCNZXNIMWFDzmBXAsNZekFQ=="
 }
