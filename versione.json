@@ -1,9 +1,9 @@
 {
- "numero": 42,
- "nome": "5.5",
+ "numero": 43,
+ "nome": "5.6",
  "minimo": 31,
- "sha256": "3d5c2a9b76ac38d6dfcdc2c23462142e4fcd49c37f79a216680096b2e654c4b1",
- "byte": 3149934,
- "novita": "• Altri 10 cantanti: adesso sono 60\n• L'anteprima mostra subito la grafica vera\n• Tolti oggetti e parole che non c'entravano\n• Piccoli errori sistemati",
- "firma": "C0SLXqf7GTIg711nFFZqiNsKKRPFhjnJype12O4HvBIOeGGuy2Hxr/ICdwKy13Lvjp3OkwlB00Pqt8lZHQR9Wer6scnhIgB/+/3aC1nkcBHqgV1AEfaGGq/6qLdOdwquFBT0anDigO+F+8g4U9E1i0Q4xat5wFUzwO2DSDhWk3FH0mn3IueMIHOypE4GZ5TenBkWopl1NvQGSuCpwFw6kWrC3pq3VP5iwPmvMmuvlMG6yXSPdxIz7B2VAcewPr+wjnk1zzivFJyvy3omIegK2b3L/6e8P1/TnSr9SKojwr1yVYUpbSkTOum6BT7uBBWmCNZXNIMWFDzmBXAsNZekFQ=="
+ "sha256": "16a01285f2b061c4537e1dcedba111801e43c932772c4e3f5083aa515e28e87d",
+ "byte": 3190016,
+ "novita": "• 100 cantanti: 40 nuovi\n• 860 testi pronti\n• Testi sui dischi in arrivo e su Sanremo 2027\n• Tolte frasi e titoli ripetuti",
+ "firma": "lW4GFYVucGdgUdpmM+eUSfmObeEp+Xg2vv1Rth2UvH2CSyg6plgnjJ2QMcyDMwrz+td+TsivIdlnla6gCIQzbadeZlVAoA6K3KuTbu+03JMxJYl1AoSDeygN3vnkqyHCpPLC08lGVg4r06i7yFgF8WOmB07hqhzYUSdkYalb21EEkaJm9s0AmJxdvdqNyOxI9OPqGYt7liy+cpZH67MIfaevZeaORCIhRQkZ6enKqYeVhIjhr2TofR0w1ypv+7pZQogq7DpmUv9PPHo5CksoJ+EsLYpJxzPUcDOyKeSgGOAOdYdFxsGpuvXQ1kSCnPCVqmLx0MBrwMBJiWz8D8pl/g=="
 }
