@@ -1,9 +1,9 @@
 {
- "numero": 43,
- "nome": "5.6",
+ "numero": 44,
+ "nome": "6.0",
  "minimo": 31,
- "sha256": "16a01285f2b061c4537e1dcedba111801e43c932772c4e3f5083aa515e28e87d",
- "byte": 3190016,
- "novita": "• 100 cantanti: 40 nuovi\n• 860 testi pronti\n• Testi sui dischi in arrivo e su Sanremo 2027\n• Tolte frasi e titoli ripetuti",
- "firma": "lW4GFYVucGdgUdpmM+eUSfmObeEp+Xg2vv1Rth2UvH2CSyg6plgnjJ2QMcyDMwrz+td+TsivIdlnla6gCIQzbadeZlVAoA6K3KuTbu+03JMxJYl1AoSDeygN3vnkqyHCpPLC08lGVg4r06i7yFgF8WOmB07hqhzYUSdkYalb21EEkaJm9s0AmJxdvdqNyOxI9OPqGYt7liy+cpZH67MIfaevZeaORCIhRQkZ6enKqYeVhIjhr2TofR0w1ypv+7pZQogq7DpmUv9PPHo5CksoJ+EsLYpJxzPUcDOyKeSgGOAOdYdFxsGpuvXQ1kSCnPCVqmLx0MBrwMBJiWz8D8pl/g=="
+ "sha256": "f071fb12e1b3ac475251734143d2dafeff9a54b664b0efb75f418ece1b3e6df8",
+ "byte": 3206074,
+ "novita": "• Un personaggio 3D che parla, muove la bocca e le mani\n• Musica sotto la voce, diversa per ogni genere\n• Voce cattiva, più bassa e graffiante\n• Scritte grandi e titolo all'inizio, stile TikTok\n• L'app si ricorda le foto di ogni cantante",
+ "firma": "Rw/6yuehdJLTgKyOZsGOm2nn1ho+iuTQ23yknDInTjXC16JugYZElI/VWrwq91Y06B4EZ7R1mScp32UGexkCXijXplvAMB3yyLXEWlRLK9cOGQPuO2qyuSCoJjZojBwtm+XfJMCWhdAiw6b8j2tCL7XXnh0ihPN+0AJK4g0Ogl19ZGTdXV+w/fi72iHxfW6oFd79qtTA5n66sLjTpRN5h0COvTiuvSxL5fxAWET1yMEeGJ22u4OHtOF8xcxoz7a/fvVDp50BW3JnXa7w6Or3ePqhL9bnzg0QJ1m6WbCYPrgwp+PHhqT3F4St9NTHghkNqQoy4g5u2lp3/oPto2GUCQ=="
 }
